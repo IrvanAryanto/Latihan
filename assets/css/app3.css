@@ -1,0 +1,21 @@
+*{
+    background-color: #8D8DAA;
+}
+
+h1, h2, h3{
+    color: #DFDFDE;
+    background-color: #000000;
+    font-size: smaller;
+}
+
+span{
+    color: #ffffff;
+}
+
+#list2 {
+    color: #ff0000;
+}
+
+.mark{
+    background-color: aquamarine;
+}
